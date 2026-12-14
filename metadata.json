@@ -1,0 +1,6 @@
+{
+  "name": "ARCAX Technologies",
+  "description": "Intelligence Beyond Limits. AI Chatbots, AI Agents, & 3D Web Development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
